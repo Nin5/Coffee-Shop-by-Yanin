@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Shop by Yanin</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sarabun:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+        theme:{
+            extend:{
+                colors:{
+                    text:{
+                        't1':"#2B2B2B",
+                        't2':"#8E7B6B",
+                    },
+                    backgroud:{
+                        'b1':"#F5E9DC",
+                        'b2':"#4B2E2A",
+                    },
+                    Highlight:{
+                        'h1':"#C99A5B", 
+                    }
+
+                },
+                fontFamily:{
+                    'title':['Kanit','serif'],
+                    'content':['Sarabun','sans-serif']
+                }
+            }
+        }
+    }
+  </script>
+</head>
+<body class="bg-backgroud-b1 font-content text-text-t1">
+  <!-- Navigation with logo -->
+    <nav class="flex items-center justify-between p-4 bg-white shadow">
+    <div class="flex items-center gap-2">
+    <img src="image/p2.png" alt="Logo"  class="h-20 w-auto transition duration-300 hover:brightness-125">
+    </div>
+
+
+    <ul class="hidden md:flex gap-6 font-title text-lg">
+    <li class="hover:text-Highlight-h1 cursor-pointer transition">หน้าแรก</li>
+    <li class="hover:text-Highlight-h1 cursor-pointer transition">เมนู</li>
+    <li class="hover:text-Highlight-h1 cursor-pointer transition">ติดต่อเรา</li>
+    </ul>
+    </nav>
+
+    <!-- Banner ร้าน -->
+    <section class="w-full mt-4">
+        <img src="image/p5.png" alt="Coffee Shop" class="w-full h-100 object-cover rounded-xl shadow">
+    </section>
+
+   <!-- ข้อมูลร้าน -->
+    <section class="text-center py-10 bg-white/80 rounded-2xl mx-4 mt-8 
+        shadow-[0_4px_20px_rgba(0,0,0,0.1)] 
+        backdrop-blur-sm 
+        border border-[#e8e0d8] 
+        outline outline-1 outline-[#c2b4a8]/40
+        outline-offset-[-6px]">
+
+    <h2 class="font-title text-5xl text-backgroud-b2 tracking-wide drop-shadow-sm">
+        Coffee Shop By Yanin
+    </h2>
+
+    <!-- เส้นคั่นบางๆ -->
+    <div class="w-24 h-1 bg-Highlight-h1 mx-auto mt-4 rounded-full"></div>
+
+    <!-- ช่อง Social พร้อมไอคอน -->
+    <div class="flex justify-center gap-10 mt-6 text-backgroud-b2 font-content text-lg">
+
+        <!-- Facebook -->
+        <a href="#" class="flex items-center gap-2 hover:text-Highlight-h1 transition text-2xl">
+            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/facebook.svg"
+                class="w-6 h-6 opacity-80" alt="Facebook">
+            <span>CoffeeShop</span>
+        </a>
+
+        <!-- Line -->
+        <a href="#" class="flex items-center gap-2 hover:text-Highlight-h1 transition text-2xl">
+            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/line.svg"
+                class="w-6 h-6 opacity-80" alt="Line">
+            <span>@coffeeshop</span>
+        </a>
+
+        <!-- X -->
+        <a href="#" class="flex items-center gap-2 hover:text-Highlight-h1 transition text-2xl">
+            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/x.svg"
+                class="w-6 h-6 opacity-80" alt="X">
+            <span>@coffeeYN</span>
+        </a>
+
+    </div>
+    </section>
+
+    
+
+
+    
+
+
+    <!-- แบนเนอร์โปรโมชั่น 3 อัน -->
+    <section class="grid mt-4 md:grid-cols-3 gap-4 p-4">
+        <img src="image/po1.png" class="rounded-xl shadow transform transition duration-300 hover:scale-105" class="rounded-xl shadow" alt="Promo1">
+        <img src="image/po2.png" class="rounded-xl shadow transform transition duration-300 hover:scale-105" class="rounded-xl shadow" alt="Promo2">
+        <img src="image/po3.png" class="rounded-xl shadow transform transition duration-300 hover:scale-105" class="rounded-xl shadow" alt="Promo3">
+    </section>
+
+    <!-- เมนูแบบ Card -->
+   <section class="p-6">
+    <h2 class="font-title text-3xl text-backgroud-b2 mb-6 text-center">
+        ☕ <span class="ml-2">เมนูของร้าน</span> ☕
+    </h2>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+
+    <!-- card 1 -->
+    <div class="bg-white rounded-xl shadow p-4 text-center transform transition duration-300 hover:scale-105">
+        <img src="image/a3.png" class="rounded-lg h-56 w-full object-contain mx-auto" alt="Latte">
+        <h3 class="font-title text-xl mt-2">มอคค่า</h3>
+        <p class="text-Highlight-h1 text-lg">65 บาท</p>
+    </div>
+
+
+    <!-- card 2 -->
+    <div class="bg-white rounded-xl shadow p-4 text-center transform transition duration-300 hover:scale-105">
+        <img src="image/a2.png" class="rounded-lg h-56 w-full object-contain mx-auto" alt="Americano">
+        <h3 class="font-title text-xl mt-2">ลาเต้</h3>
+        <p class="text-Highlight-h1 text-lg">55 บาท</p>
+    </div>
+
+
+    <!-- card 3 -->
+    <div class="bg-white rounded-xl shadow p-4 text-center transform transition duration-300 hover:scale-105">
+        <img src="image/a1.png" class="rounded-lg h-56 w-full object-contain mx-auto" alt="Mocha">
+        <h3 class="font-title text-xl mt-2">คาปูชิโน่</h3>
+        <p class="text-Highlight-h1 text-lg">70 บาท</p>
+    </div>
+
+
+    <!-- card 4 -->
+    <div class="bg-white rounded-xl shadow p-4 text-center transform transition duration-300 hover:scale-105">
+        <img src="image/a4.png" class="rounded-lg h-56 w-full object-contain mx-auto" alt="Salted Caramel">
+        <h3 class="font-title text-xl mt-2">อเมริกาโน่</h3>
+        <p class="text-Highlight-h1 text-lg">80 บาท</p>
+    </div>
+
+
+    <!-- card 5 -->
+    <div class="bg-white rounded-xl shadow p-4 text-center transform transition duration-300 hover:scale-105">
+        <img src="image/a5.png" class="rounded-lg h-56 w-full object-contain mx-auto" alt="Caramel Macchiato">
+        <h3 class="font-title text-xl mt-2">เอสเพลสโซ่</h3>
+        <p class="text-Highlight-h1 text-lg">85 บาท</p>
+    </div>
+
+    <!-- card 6 -->
+    <div class="bg-white rounded-xl shadow p-4 text-center transform transition duration-300 hover:scale-105">
+        <img src="image/a6.png" class="rounded-lg h-56 w-full object-contain mx-auto" alt="Caramel Macchiato">
+        <h3 class="font-title text-xl mt-2">มัทฉะลาเต้</h3>
+        <p class="text-Highlight-h1 text-lg">95 บาท</p>
+    </div>
+
+
+    </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="bg-backgroud-b2 text-white text-center p-4 mt-6 font-title">
+         © 2025 Coffee Shop By Yanin
+         <p class="font-title text-text-b1 text-lg mt-1 ">โทร: 000-000-0000 ที่อยู่ 136 หมู่ 8 ตำบลลำพยา อำเภอเมือง จังหวัดนครปฐม</p>
+        
+    </footer>
+
+
+</body>
+</html>
